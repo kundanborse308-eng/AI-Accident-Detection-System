@@ -4,8 +4,8 @@ numpy
 scikit-learn
 matplotlib
 seaborn
-opencv-python
 ultralytics
+opencv-python-headless
 lap>=0.5.12
 streamlit-webrtc
 streamlit-autorefresh
