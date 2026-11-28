@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+opencv-python
+ultralytics
+lap>=0.5.12
+streamlit-webrtc
+streamlit-autorefresh
